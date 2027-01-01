@@ -1,8 +1,44 @@
 const products = [
-  { id: "senja-aren", name: "Soreva Aren Latte", category: ["signature", "espresso"], price: 28000, description: "Espresso, susu segar, dan manisnya gula aren.", tag: "FAVORIT", cup: "cup-aren", symbol: "☕" },
-  { id: "caramel-cloud", name: "Caramel Cloud", category: ["signature", "espresso"], price: 32000, description: "Karamel lembut dengan espresso double shot.", tag: "BEST SELLER", cup: "cup-latte", symbol: "☕" },
-  { id: "matcha-senja", name: "Matcha Senja", category: ["non-kopi"], price: 30000, description: "Matcha Jepang premium, creamy dan menenangkan.", tag: "NON-KOPI", cup: "cup-matcha", symbol: "🍵" },
-  { id: "choco-hazelnut", name: "Choco Hazelnut", category: ["non-kopi"], price: 31000, description: "Cokelat kaya rasa dengan sentuhan hazelnut.", tag: "COMFORT CUP", cup: "cup-choco", symbol: "☕" }
+  {
+    id: "soreva-aren",
+    name: "Soreva Aren Latte",
+    category: ["signature", "espresso"],
+    price: 28000,
+    description: "Espresso, susu segar, dan manisnya gula aren.",
+    tag: "FAVORIT",
+    image: "images/soreva-aren-latte.png",
+    symbol: "☕"
+  },
+  {
+    id: "caramel-cloud",
+    name: "Caramel Cloud",
+    category: ["signature", "espresso"],
+    price: 32000,
+    description: "Karamel lembut dengan espresso double shot.",
+    tag: "BEST SELLER",
+    image: "images/caramel-cloud.png",
+    symbol: "☕"
+  },
+  {
+    id: "matcha-soreva",
+    name: "Matcha Soreva",
+    category: ["non-kopi"],
+    price: 30000,
+    description: "Matcha premium yang creamy dan menenangkan.",
+    tag: "NON-KOPI",
+    image: "images/matcha-soreva.png",
+    symbol: "🍵"
+  },
+  {
+    id: "choco-hazelnut",
+    name: "Choco Hazelnut",
+    category: ["non-kopi"],
+    price: 31000,
+    description: "Cokelat kaya rasa dengan sentuhan hazelnut.",
+    tag: "COMFORT CUP",
+    image: "images/choco-hazelnut.png",
+    symbol: "☕"
+  }
 ];
 
 const rupiah = (amount) => new Intl.NumberFormat("id-ID", {
@@ -30,23 +66,33 @@ function renderMenu(filter = "semua") {
   const visibleProducts = filter === "semua"
     ? products
     : products.filter((product) => product.category.includes(filter));
+menuGrid.innerHTML = visibleProducts.map((product, index) => `
+  <article class="menu-card" style="animation-delay: ${index * 65}ms">
+    <div class="product-visual">
+      <span class="product-tag">${product.tag}</span>
+      <img
+        class="product-photo"
+        src="${product.image}"
+        alt="Foto ${product.name}"
+        loading="lazy"
+      >
+    </div>
 
-  menuGrid.innerHTML = visibleProducts.map((product, index) => `
-    <article class="menu-card" style="animation-delay: ${index * 65}ms">
-      <div class="product-visual">
-        <span class="product-tag">${product.tag}</span>
-        <span class="product-like" aria-hidden="true">✳</span>
-        <span class="cup-halo"></span>
-        <span class="product-cup ${product.cup}" aria-hidden="true"></span>
+    <div class="product-info">
+      <div class="product-title-row">
+        <h3 class="product-title">${product.name}</h3>
+        <span class="product-price">${rupiah(product.price)}</span>
       </div>
-      <div class="product-info">
-        <div class="product-title-row"><h3 class="product-title">${product.name}</h3><span class="product-price">${rupiah(product.price)}</span></div>
-        <p class="product-description">${product.description}</p>
-        <button class="add-to-cart" type="button" data-add="${product.id}" aria-label="Tambah ${product.name} ke keranjang">Tambah ke pesanan <span>+</span></button>
-      </div>
-    </article>
-  `).join("");
-}
+
+      <p class="product-description">${product.description}</p>
+
+      <button class="add-to-cart" type="button"
+        data-add="${product.id}">
+        Tambah ke pesanan <span>+</span>
+      </button>
+    </div>
+  </article>
+`).join("");
 
 function getCartQuantity() {
   return [...cart.values()].reduce((total, item) => total + item.quantity, 0);
