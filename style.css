@@ -208,6 +208,7 @@ h1 em, h2 em { color: var(--rust); font-weight: 500; }
 .product-visual {
   position: relative;
   isolation: isolate;
+  background: #eee8dc;
 }
 
 .product-visual::before,
@@ -221,8 +222,9 @@ h1 em, h2 em { color: var(--rust); font-weight: 500; }
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
+  padding: 8px;
   transition: transform 0.4s ease;
 }
 
@@ -231,5 +233,5 @@ h1 em, h2 em { color: var(--rust); font-weight: 500; }
 }
 
 .menu-card:hover .product-photo {
-  transform: scale(1.04);
+  transform: scale(1.03);
 }
