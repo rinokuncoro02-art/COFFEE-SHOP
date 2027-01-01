@@ -6,7 +6,7 @@ const products = [
     price: 28000,
     description: "Espresso, susu segar, dan manisnya gula aren.",
     tag: "FAVORIT",
-    image: "images/soreva-aren-latte.png",
+    image: "soreva-aren-latte.png",
     symbol: "☕"
   },
   {
@@ -16,7 +16,7 @@ const products = [
     price: 32000,
     description: "Karamel lembut dengan espresso double shot.",
     tag: "BEST SELLER",
-    image: "images/caramel-cloud.png",
+    image: "caramel-cloud.png",
     symbol: "☕"
   },
   {
@@ -26,7 +26,7 @@ const products = [
     price: 30000,
     description: "Matcha premium yang creamy dan menenangkan.",
     tag: "NON-KOPI",
-    image: "images/matcha-soreva.png",
+    image: "matcha-soreva.png",
     symbol: "🍵"
   },
   {
@@ -36,7 +36,7 @@ const products = [
     price: 31000,
     description: "Cokelat kaya rasa dengan sentuhan hazelnut.",
     tag: "COMFORT CUP",
-    image: "images/choco-hazelnut.png",
+    image: "choco-hazelnut.png",
     symbol: "☕"
   }
 ];
@@ -93,7 +93,7 @@ menuGrid.innerHTML = visibleProducts.map((product, index) => `
     </div>
   </article>
 `).join("");
-
+}
 function getCartQuantity() {
   return [...cart.values()].reduce((total, item) => total + item.quantity, 0);
 }
