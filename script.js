@@ -1,5 +1,5 @@
 const products = [
-  { id: "senja-aren", name: "Senja Aren Latte", category: ["signature", "espresso"], price: 28000, description: "Espresso, susu segar, dan manisnya gula aren.", tag: "FAVORIT", cup: "cup-aren", symbol: "☕" },
+  { id: "senja-aren", name: "Soreva Aren Latte", category: ["signature", "espresso"], price: 28000, description: "Espresso, susu segar, dan manisnya gula aren.", tag: "FAVORIT", cup: "cup-aren", symbol: "☕" },
   { id: "caramel-cloud", name: "Caramel Cloud", category: ["signature", "espresso"], price: 32000, description: "Karamel lembut dengan espresso double shot.", tag: "BEST SELLER", cup: "cup-latte", symbol: "☕" },
   { id: "matcha-senja", name: "Matcha Senja", category: ["non-kopi"], price: 30000, description: "Matcha Jepang premium, creamy dan menenangkan.", tag: "NON-KOPI", cup: "cup-matcha", symbol: "🍵" },
   { id: "choco-hazelnut", name: "Choco Hazelnut", category: ["non-kopi"], price: 31000, description: "Cokelat kaya rasa dengan sentuhan hazelnut.", tag: "COMFORT CUP", cup: "cup-choco", symbol: "☕" }
@@ -208,14 +208,14 @@ document.querySelector("#member-form").addEventListener("submit", (event) => {
   const name = formData.get("name").trim();
   event.currentTarget.reset();
   closeDialog(memberDialog);
-  showToast(`Selamat bergabung, ${name}! Kamu sekarang Teman Senja.`);
+  showToast(`Selamat bergabung, ${name}! Kamu sekarang Soreva Member.`);
 });
 
 document.querySelector("#newsletter-form").addEventListener("submit", (event) => {
   event.preventDefault();
   if (!event.currentTarget.reportValidity()) return;
   event.currentTarget.reset();
-  showToast("Terima kasih! Kamu akan mendapat kabar baik dari Kopi Senja.");
+  showToast("Terima kasih! Kamu akan mendapat kabar baik dari Soreva Coffee.");
 });
 
 const menuToggle = document.querySelector("#menu-toggle");
