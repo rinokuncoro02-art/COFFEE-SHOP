@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17130f">
+  <meta name="description" content="Nikmati kopi spesialti dan suasana hangat Kopi Senja. Pesan kopi favoritmu, bayar dengan mudah, dan dapatkan keuntungan sebagai member.">
+  <title>Kopi Senja — Seduh Cerita, Nikmati Senja</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span>✦</span> Dibuat dengan hati, diseduh setiap hari <span class="announcement-divider">/</span> Gratis ongkir untuk pesanan di atas Rp100.000 <span>✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Kopi Senja, kembali ke beranda">
+      <span class="brand-mark" aria-hidden="true">☼</span>
+      <span class="brand-name">kopi<span>senja</span><small>ROASTERY & COFFEE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a class="nav-link active" href="#beranda">Beranda</a>
+      <a class="nav-link" href="#menu">Menu</a>
+      <a class="nav-link" href="#cerita">Cerita kami</a>
+      <a class="nav-link" href="#member">Membership</a>
+    </nav>
+    <div class="header-actions">
+      <button class="member-link" id="open-member" type="button">Gabung member <span>↗</span></button>
+      <button class="cart-button" id="open-cart" type="button" aria-label="Buka keranjang belanja">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L21 9H6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.25" fill="currentColor"/><circle cx="18" cy="20" r="1.25" fill="currentColor"/></svg>
+        <span>Pesanan</span><span class="cart-count" id="cart-count">0</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> KOPI LOKAL, RASA ISTIMEWA</div>
+        <h1>Temukan jeda<br>di setiap <em>seduhan.</em></h1>
+        <p class="hero-description">Dari biji pilihan hingga cangkir pertamamu, setiap tegukan punya cerita. Yuk, temukan kopi yang paling cocok dengan harimu.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#menu">Jelajahi menu <span>↗</span></a>
+          <a class="text-link" href="#cerita"><span class="play-icon">▷</span> Kenali Kopi Senja</a>
+        </div>
+        <div class="hero-social-proof">
+          <div class="avatar-stack" aria-hidden="true"><span>R</span><span>A</span><span>D</span><span>+</span></div>
+          <div><div class="stars">★★★★★ <span>4.9/5</span></div><p>Diseduh untuk 2.000+ pecinta kopi</p></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi 3D secangkir kopi latte">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <span class="floating-note note-top">100% ARABIKA <span>✦</span></span>
+        <span class="floating-note note-side">ROASTED FRESH<br><strong>SETIAP HARI</strong></span>
+        <span class="bean bean-one"></span><span class="bean bean-two"></span><span class="bean bean-three"></span>
+        <div class="cup-scene">
+          <div class="steam steam-one"></div><div class="steam steam-two"></div><div class="steam steam-three"></div>
+          <div class="cup">
+            <div class="coffee"><div class="latte-art"><span></span><span></span><span></span></div></div>
+            <div class="cup-body"><span class="cup-logo">☼</span></div>
+            <div class="cup-handle"></div>
+          </div>
+          <div class="saucer"></div>
+        </div>
+        <div class="hero-art-caption"><span class="caption-dot"></span><span>HOUSE SIGNATURE</span><strong>Senja Aren Latte</strong><span class="caption-price">28K</span></div>
+      </div>
+      <div class="hero-bottom"><span>01 — 04</span><span class="bottom-rule"></span><span>GULIR UNTUK MENJELAJAH</span><span class="scroll-arrow">↓</span></div>
+    </section>
+
+    <section class="benefits" aria-label="Keunggulan Kopi Senja">
+      <div><span class="benefit-icon">✳</span><span><strong>Biji pilihan</strong><small>100% biji lokal berkualitas</small></span></div>
+      <div><span class="benefit-icon">◷</span><span><strong>Selalu fresh</strong><small>Disangrai dalam batch kecil</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><strong>Dibuat sepenuh hati</strong><small>Untuk momen baik setiap hari</small></span></div>
+      <div><span class="benefit-icon">♧</span><span><strong>Petani lokal</strong><small>Tumbuh bersama komunitas</small></span></div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> DARI BAR UNTUKMU</div><h2>Teman baik <em>harimu.</em></h2></div>
+        <p>Diracik perlahan, dinikmati sepenuh hati.<br>Pilih yang paling kamu suka.</p>
+      </div>
+      <div class="menu-filters" role="group" aria-label="Filter kategori menu">
+        <button class="filter-button active" type="button" data-filter="semua">Semua menu <span>04</span></button>
+        <button class="filter-button" type="button" data-filter="signature">Signature</button>
+        <button class="filter-button" type="button" data-filter="espresso">Espresso based</button>
+        <button class="filter-button" type="button" data-filter="non-kopi">Non-kopi</button>
+      </div>
+      <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+      <div class="menu-footer"><span>SEMUA MINUMAN DIBUAT SAAT KAMU MEMESAN</span><a href="#menu">Lihat menu lengkap <span>↗</span></a></div>
+    </section>
+
+    <section class="story-section" id="cerita">
+      <div class="story-visual">
+        <div class="story-tile tile-back"><span class="tile-label">DARI KEBUN PILIHAN</span><div class="plant-art"><span></span><span></span><span></span><span></span></div></div>
+        <div class="story-tile tile-front"><span class="roast-stamp">SANGRAI<br>LOKAL<br><strong>EST. 2020</strong></span><div class="coffee-bag"><span class="bag-seal">☼</span><strong>KOPI<br>SENJA</strong><small>ARABIKA · JAWA BARAT</small></div></div>
+        <div class="story-note"><strong>01<span>/</span>04</strong><span>BEANS WITH A STORY</span></div>
+      </div>
+      <div class="story-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> KOPI YANG PUNYA CERITA</div>
+        <h2>Rasa yang baik<br>selalu punya <em>akar.</em></h2>
+        <p>Kami percaya secangkir kopi yang enak dimulai dari hubungan yang baik. Karena itu, setiap biji Kopi Senja berasal dari petani lokal yang kami kenal, pilih, dan dukung bersama.</p>
+        <p>Disangrai segar dalam batch kecil, supaya setiap aroma dan rasa terbaiknya sampai ke cangkirmu.</p>
+        <a class="button button-outline" href="#member">Cerita selengkapnya <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="member-section" id="member">
+      <div class="member-inner">
+        <div class="member-copy"><div class="eyebrow"><span class="eyebrow-line"></span> TEMAN SENJA CLUB</div><h2>Makin sering ngopi,<br>makin banyak <em>cerita.</em></h2><p>Gabung gratis dan kumpulkan poin setiap kali pesan. Ada kejutan kecil untuk setiap momen spesialmu.</p><button class="button button-light" id="join-member" type="button">Gabung gratis sekarang <span>↗</span></button><div class="member-perks"><span>✳ 1 poin tiap Rp10.000</span><span>✳ Reward ulang tahun</span><span>✳ Promo khusus member</span></div></div>
+        <div class="loyalty-card" aria-label="Contoh kartu membership Teman Senja"><div class="loyalty-top"><span class="loyalty-logo">☼ &nbsp; KOPI SENJA</span><span>MEMBER NO. 02481</span></div><div class="loyalty-middle"><span>TEMAN<br><strong>SENJA.</strong></span><span class="card-sun">☼</span></div><div class="loyalty-bottom"><span>SETIAP CANGKIR, ADA CERITA.</span><span>✦ &nbsp; ✦ &nbsp; ✦</span></div></div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div><span class="eyebrow">SEDIKIT KABAR BAIK</span><h2>Cerita baru, langsung di inbox.</h2></div>
+      <form class="newsletter-form" id="newsletter-form"><label class="sr-only" for="newsletter-email">Alamat email</label><input id="newsletter-email" type="email" placeholder="Alamat email kamu" required><button type="submit" aria-label="Daftar newsletter">↗</button></form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#beranda"><span class="brand-mark">☼</span><span class="brand-name">kopi<span>senja</span><small>ROASTERY & COFFEE</small></span></a><span>© 2025 Kopi Senja. Dibuat dengan hati dan kopi.</span><div><a href="#menu">Instagram</a><a href="#cerita">Lokasi kami</a><a href="mailto:halo@kopisenja.example">Hubungi kami</a></div></footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-hidden="true" inert>
+    <div class="drawer-header"><div><span class="eyebrow">PILIHANMU</span><h2 id="cart-title">Keranjang <em>pesanan.</em></h2></div><button class="icon-button close-panel" type="button" aria-label="Tutup keranjang">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty"><span>☕</span><strong>Belum ada kopi di sini.</strong><p>Yuk, pilih teman baik untuk harimu.</p><button class="text-link close-panel" type="button">Jelajahi menu ↗</button></div>
+    <div class="cart-summary" id="cart-summary"><div><span>Subtotal</span><strong id="cart-subtotal">Rp0</strong></div><small>Ongkir dihitung saat konfirmasi pesanan.</small><button class="button button-primary checkout-button" id="checkout-button" type="button">Lanjut ke pembayaran <span>↗</span></button></div>
+  </aside>
+
+  <dialog class="form-dialog" id="checkout-dialog">
+    <button class="icon-button dialog-close" type="button" aria-label="Tutup">×</button>
+    <span class="eyebrow">TINGGAL SELANGKAH LAGI</span><h2>Konfirmasi <em>pesanan.</em></h2><p class="dialog-intro">Pilih metode pembayaran yang nyaman untukmu.</p>
+    <form id="checkout-form">
+      <label class="field-label" for="customer-name">Nama lengkap</label><input class="form-field" id="customer-name" name="name" autocomplete="name" placeholder="Nama kamu" required>
+      <label class="field-label" for="customer-phone">Nomor WhatsApp</label><input class="form-field" id="customer-phone" name="phone" type="tel" autocomplete="tel" placeholder="08xxxxxxxxxx" pattern="\+?[0-9]{8,15}" required>
+      <span class="field-label">Metode pembayaran</span>
+      <div class="payment-options"><label class="payment-option"><input type="radio" name="payment" value="QRIS" checked><span class="payment-icon">▦</span><span><strong>QRIS</strong><small>Scan dari aplikasi favoritmu</small></span><span class="radio-mark"></span></label><label class="payment-option"><input type="radio" name="payment" value="Transfer bank"><span class="payment-icon">▤</span><span><strong>Transfer bank</strong><small>BCA, BNI, Mandiri, dan lainnya</small></span><span class="radio-mark"></span></label><label class="payment-option"><input type="radio" name="payment" value="Bayar di tempat"><span class="payment-icon">◉</span><span><strong>Bayar di tempat</strong><small>Bayar saat pesanan diambil</small></span><span class="radio-mark"></span></label></div>
+      <div class="checkout-total"><span>Total pembayaran</span><strong id="checkout-total">Rp0</strong></div>
+      <button class="button button-primary dialog-submit" type="submit">Buat pesanan <span>↗</span></button>
+      <small class="demo-note">Pembayaran ini adalah simulasi demo; tidak ada transaksi nyata.</small>
+    </form>
+  </dialog>
+
+  <dialog class="form-dialog member-dialog" id="member-dialog">
+    <button class="icon-button dialog-close" type="button" aria-label="Tutup">×</button>
+    <span class="eyebrow">TEMAN SENJA CLUB</span><h2>Selamat datang di <em>lingkaran kami.</em></h2><p class="dialog-intro">Daftar gratis dan nikmati kabar baik dari setiap cangkir.</p>
+    <form id="member-form"><label class="field-label" for="member-name">Nama lengkap</label><input class="form-field" id="member-name" name="name" autocomplete="name" placeholder="Nama kamu" required><label class="field-label" for="member-email">Alamat email</label><input class="form-field" id="member-email" name="email" type="email" autocomplete="email" placeholder="kamu@email.com" required><button class="button button-primary dialog-submit" type="submit">Daftar jadi member <span>↗</span></button><small class="demo-note">Keanggotaan demo disimpan di browser ini saja.</small></form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
